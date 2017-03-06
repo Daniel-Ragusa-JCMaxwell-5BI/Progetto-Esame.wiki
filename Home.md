@@ -1,15 +1,6 @@
 # Progetto esame
 <br>
 <br>
-
-Vari punti:
+## Realizzazione di un videogioco tramite l' apposito software Unity che permette di per l' appunto di creare giochi sia in 2D che in 3D.
 <br>
- -Pianificazione della struttura del gioco
-<br> 
- -Creazione e modifica di sprite
-<br>
- -Inserimento di sprite del gioco
-<br>
- -Creazione di script con cSharp su Unuty
-<br>
- -V  
+###  
