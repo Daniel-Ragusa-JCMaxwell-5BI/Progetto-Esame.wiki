@@ -1,4 +1,4 @@
-**1) Nome gioco**: The Kingdom of Arnor
+# **1) Nome gioco**: The Kingdom of Arnor
 
 **2) Trama**: <br>
 Braum è un elfo oscuro amico della buona gente ma nemico degli umani.<br>
