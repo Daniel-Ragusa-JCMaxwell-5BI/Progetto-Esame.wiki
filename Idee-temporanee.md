@@ -28,7 +28,7 @@ _Tutti i rifugiati e coloro che contestarono, compresi i miei genitori, furono a
 _Io ora ho deciso di richiamare a me gli antichi abitanti di questi territori, gli umani la pagheranno cara. Per anni hanno giocato con i sentimenti propri ed altrui, insultando e beffandosi della natura ma ora, ora diventeranno loro gli schiavi._
 
 _Tu sei un umano?"_ <br>
--> Rispondi si: Frase di Braum, si torna all'inizio. 
+-> Rispondi si: Frase di Braum, si torna all'inizio. <br>
 -> Rispondi no: Inizia il gioco.
 
 # Schermate di morte
