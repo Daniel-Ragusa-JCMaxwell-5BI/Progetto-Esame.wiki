@@ -1,6 +1,6 @@
 **1) Nome gioco**: The Kingdom of Arnor
 
-**2) Trama**:
+**2) Trama**: <br>
 Braum è un elfo oscuro amico della buona gente ma nemico degli umani.<br>
 Il regno di Arnor, luogo in cui si svolge la vicenda, è un regno governato da un re molto apprezzato dalla razza odiata dal nostro protagonista.<br>
 L'elfo desidera instaurare un regime plurirazziale ed autoritario, nemico dell'umanità.
