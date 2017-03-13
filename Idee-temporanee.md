@@ -14,14 +14,14 @@ Riuscirai a guidare il nostro eroe-antieroe verso il trionfo e la gloria?
 - Settings: Permette di verificare e modificare i vari settaggi di gioco come la risoluzione e l'audio. 
 - Commands: Illustra i principali comandi, come gli input per muoversi correttamente nello spazio di gioco. 
 
-4) Schermata di new game:
-"Ciao giocatore, il mio nome è Braum e sono un elfo di Lindon, le terre nere. 
-Ho atteso molto questo giorno, anzi... Troppo.
-Mi sono allenato per anni attendendoti, perché tu sarai colui che mi porterà alla vittoria.
-Di cosa sto parlando? Ebbene, incominciamo dall'inizio...
-Questo è il regno di Arnor, il più vistoso e più prosperoso regno.
-Esso è governato da Gowther, un re all'apparenza buono e saggio ma, in realtà, possiede un cuore avvolto dalle tenebre.
-Quando ero ancora in fasce, egli esiliò tutti i popoli magici rendendo Arnor un regno abitato unicamente da umani.
+4) Schermata di new game: <br>
+"Ciao giocatore, il mio nome è Braum e sono un elfo di Lindon, le terre nere. <br>
+Ho atteso molto questo giorno, anzi... Troppo.<br>
+Mi sono allenato per anni attendendoti, perché tu sarai colui che mi porterà alla vittoria.<br>
+Di cosa sto parlando? Ebbene, incominciamo dall'inizio...<br>
+Questo è il regno di Arnor, il più vistoso e più prosperoso regno.<br>
+Esso è governato da Gowther, un re all'apparenza buono e saggio ma, in realtà, possiede un cuore avvolto dalle tenebre.<br>
+Quando ero ancora in fasce, egli esiliò tutti i popoli magici rendendo Arnor un regno abitato unicamente da umani.<br>
 Tutti i rifugiati e coloro che contestarono, compresi i miei genitori, furono arrestati e condotti alla piazza centrale della capitale, venendo torturati, derisi ed infine uccisi.
 
 Io ora ho deciso di richiamare a me gli antichi abitanti di questi territori, gli umani la pagheranno cara. Per anni hanno giocato con i sentimenti propri ed altrui, insultando e beffandosi della natura ma ora, ora diventeranno loro gli schiavi.
