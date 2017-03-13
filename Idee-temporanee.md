@@ -25,9 +25,9 @@ _Esso è governato da Gowther, un re all'apparenza buono e saggio ma, in realtà
 _Quando ero ancora in fasce, egli esiliò tutti i popoli magici rendendo Arnor un regno abitato unicamente da umani.<br>_
 _Tutti i rifugiati e coloro che contestarono, compresi i miei genitori, furono arrestati e condotti alla piazza centrale della capitale, venendo torturati, derisi ed infine uccisi._
 
-_Io ora ho deciso di richiamare a me gli antichi abitanti di questi territori, gli umani la pagheranno cara. Per anni hanno giocato con i sentimenti propri ed altrui, insultando e beffandosi della natura ma ora, ora diventeranno loro gli schiavi.
+_Io ora ho deciso di richiamare a me gli antichi abitanti di questi territori, gli umani la pagheranno cara. Per anni hanno giocato con i sentimenti propri ed altrui, insultando e beffandosi della natura ma ora, ora diventeranno loro gli schiavi._
 
-Tu sei un umano?"_
+_Tu sei un umano?"_ <br>
 -> Rispondi si: Frase di Braum, si torna all'inizio. 
 -> Rispondi no: Inizia il gioco.
 
