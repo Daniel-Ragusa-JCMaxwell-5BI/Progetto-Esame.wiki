@@ -22,7 +22,7 @@ L'IDE possiede diverse funzioni ed una documentazione online la quale aiuta il p
 • **Scripts**: contente tutti gli sprite nominati in maniera significativa. <br>
 • **Sprites**: contenente tutti gli sprite 2D utili al gioco.
 
-
+<br>
 # Tempo stimato alla conclusione 300h di cui:
 
 • Creare **idee** realizzabili: 5h. <br>
