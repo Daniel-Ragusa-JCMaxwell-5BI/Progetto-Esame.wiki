@@ -25,7 +25,7 @@ L'IDE possiede diverse funzioni ed una documentazione online la quale aiuta il p
 
 # Tempo stimato alla conclusione 300h di cui:
 
-• Creare **idee **realizzabili: 5h. <br>
+• Creare **idee** realizzabili: 5h. <br>
 • **Apprendimento**: 45h. <br>
 • Sviluppo **parte grafica** (disegno e colorazione sprite): 50h. <br>
 • Creazione dei principali **scripts**: 50h. <br>
