@@ -1,4 +1,4 @@
-## Generalità
+### Generalità
 
 Il gioco richiamerà i classici giochi platoform a scorrimento orizzontale.
 Esso deve avere un'interfaccia utente piuttosto intuibile ed orientamento alla personalizzazione, per quanto possibile, del gioco stesso. Il gioco dev'essere in grado di possedere un personaggio in grado di muoversi con la maggior responsività possibile, in maniera tale da garantire fluidità durante il gioco.
@@ -23,7 +23,7 @@ L'IDE possiede diverse funzioni ed una documentazione online la quale aiuta il p
 • Sprites: contenente tutti gli sprite 2D utili al gioco.
 
 
-## Tempo stimato alla conclusione 300h di cui:
+### Tempo stimato alla conclusione 300h di cui:
 
 • Creare idee realizzabili: 5h.
 • Apprendimento: 45h.
