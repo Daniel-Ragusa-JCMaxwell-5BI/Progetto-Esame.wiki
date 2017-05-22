@@ -1,7 +1,7 @@
 # Generalità
 
 Il gioco richiamerà i classici giochi platoform a scorrimento orizzontale.
-Esso deve avere un'interfaccia utente piuttosto intuibile ed orientamento alla personalizzazione, per quanto possibile, del gioco stesso. Il gioco dev'essere in grado di possedere un personaggio in grado di muoversi con la maggior responsività possibile, in maniera tale da garantire fluidità durante il gioco.
+Esso deve avere un'interfaccia utente piuttosto intuibile ed orientamento alla personalizzazione, per quanto possibile, del gioco stesso. Il gioco dev'essere in grado di possedere un personaggio capace di muoversi con la maggior responsività possibile, in maniera tale da garantire fluidità durante il gioco.
 
 ### Deve dunque possedere:
 • Un **menù iniziale** dal quale è possibile andare a visualizzare i comandi, i settaggi, iniziare il gioco ed uscire dal game. <br>
@@ -10,7 +10,7 @@ Esso deve avere un'interfaccia utente piuttosto intuibile ed orientamento alla p
 Tutte le attività verranno svolte all'interno dell'IDE Unity3D, funzione 2D.
 L'IDE possiede diverse funzioni ed una documentazione online la quale aiuta il programmatore.
 
-### Altri importanti strumenti integrati e non ma utilizzati sono:
+### Altri importanti strumenti, integrati e non, ma utilizzati sono:
 • **Animator**: interfaccia integrata in Unity in grado di facilitare l'uso e la creazione di animazioni. <br>
 • **MonoDevelop**: software integrato in Unity e piuttosto leggero, a confronto di altri quali VisualBasic, che fornisce un appoggio alla documentazione stessa e alla programmazione in generale. Sia essa in C# o JavaScript. <br>
 • **Piskelapp**: software gratuito online per disegnare e colorare/ricolorare gli sprite.
