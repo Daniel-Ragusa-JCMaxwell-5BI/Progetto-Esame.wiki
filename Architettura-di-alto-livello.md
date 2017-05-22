@@ -11,7 +11,7 @@ Tutte le attività verranno svolte all'interno dell'IDE Unity3D, funzione 2D.
 L'IDE possiede diverse funzioni ed una documentazione online la quale aiuta il programmatore.
 
 ### Altri importanti strumenti integrati e non ma utilizzati sono:
-• **Animator**: interfaccia integrata in Unityin grado di facilitare l'uso e la creazione di animazioni. <br>
+• **Animator**: interfaccia integrata in Unity in grado di facilitare l'uso e la creazione di animazioni. <br>
 • **MonoDevelop**: software integrato in Unity e piuttosto leggero, a confronto di altri quali VisualBasic, che fornisce un appoggio alla documentazione stessa e alla programmazione in generale. Sia essa in C# o JavaScript. <br>
 • **Piskelapp**: software gratuito online per disegnare e colorare/ricolorare gli sprite.
 
