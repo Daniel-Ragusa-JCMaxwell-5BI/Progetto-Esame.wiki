@@ -21,15 +21,21 @@ L'IDE possiede diverse funzioni ed una documentazione online la quale aiuta il p
 • **Scenes**: contenente tutte le scene, potendole così richiamare nel "build settings", strumento per rendere le scene richiamabili. <br>
 • **Scripts**: contente tutti gli sprite nominati in maniera significativa. <br>
 • **Sprites**: contenente tutti gli sprite 2D utili al gioco.
+• **Resources**: contenete tutti i prefab.
 
 <br>
 
 # Tempo stimato alla conclusione 300h di cui:
 
-• Creare **idee** realizzabili: 5h. <br>
+• **Brainstorming**: 5h. <br>
+
 • **Apprendimento**: 45h. <br>
+
 • Sviluppo **parte grafica** (disegno e colorazione sprite): 50h. <br>
+Sviluppo di un
+
 • Creazione dei principali **scripts**: 50h. <br>
+
 • Risoluzione **bugs e scripts aggiuntivi**: 50h.
 
 
