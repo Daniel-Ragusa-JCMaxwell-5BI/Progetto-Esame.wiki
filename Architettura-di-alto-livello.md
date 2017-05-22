@@ -21,7 +21,7 @@ L'IDE possiede diverse funzioni ed una documentazione online la quale aiuta il p
 • **Scenes**: contenente tutte le scene, potendole così richiamare nel "build settings", strumento per rendere le scene richiamabili. <br>
 • **Scripts**: contente tutti gli sprite nominati in maniera significativa. <br>
 • **Sprites**: contenente tutti gli sprite 2D utili al gioco. <br>
-• **Resources**: contenete tutti i prefab.
+• **Resources**: contenete tutti i prefab. <br>
 • **Sounds**: contenente tutti i suoni del gioco, siano essi musiche di sottofondo o motivi particolari.
 
 <br>
