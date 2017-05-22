@@ -31,3 +31,5 @@ L'IDE possiede diverse funzioni ed una documentazione online la quale aiuta il p
 • Sviluppo **parte grafica** (disegno e colorazione sprite): 50h. <br>
 • Creazione dei principali **scripts**: 50h. <br>
 • Risoluzione **bugs e scripts aggiuntivi**: 50h.
+![](https://www.google.it/url?sa=i&rct=j&q=&esrc=s&source=imgres&cd=&cad=rja&uact=8&ved=0ahUKEwjI59Sj7oLUAhVEWBQKHSsRBpwQjRwIBw&url=http%3A%2F%2Fwww.medicalnewstoday.com%2Farticles%2F271157.php&psig=AFQjCNGQGnFuhcRhiWkH6uxyuDERMwbKDA&ust=1495520535054912)
+
