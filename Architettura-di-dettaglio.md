@@ -45,3 +45,19 @@
 • I blocchi verdi dovranno essere parte di ground scriptato in maniera tale da danneggiare il giocatore laddove ci salga sopra anche solo per un breve periodo. <br>
 • Il danno arrecato dovrà ripetersi in un lasso di tempo in relazione al tempo di reazione del giocatore. <br>
 • Il danno arrecato potrà variare in base alla tonalità di verde.
+
+<hr>
+
+# Scripts
+• Gli scripts possono essere divisi in tre livelli di difficoltà crescente: facile, medio, difficile.
+
+### Facile
+• 
+
+### Medio
+
+### Difficile
+
+<hr>
+
+# Animazioni
