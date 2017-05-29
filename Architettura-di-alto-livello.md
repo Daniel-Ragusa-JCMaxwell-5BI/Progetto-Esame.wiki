@@ -19,7 +19,7 @@ L'IDE possiede diverse funzioni ed una documentazione online la quale aiuta il p
 • **Animations**: contenete tutte le animazioni dei personaggi. <br>
 • **Images**: contenete tutte le immagini, siano esse .jpg o .png, utilizzate o utilizzabili. <br>
 • **Scenes**: contenente tutte le scene, potendole così richiamare nel "build settings", strumento per rendere le scene richiamabili. <br>
-• **Scripts**: contente tutti gli sprite nominati in maniera significativa. <br>
+• **Scripts**: contente tutti gli scripts nominati in maniera significativa. <br>
 • **Sprites**: contenente tutti gli sprite 2D utili al gioco. <br>
 • **Resources**: contenete tutti i prefab. <br>
 • **Sounds**: contenente tutti i suoni del gioco, siano essi musiche di sottofondo o motivi particolari.
@@ -41,3 +41,7 @@ Sviluppo di un
 
 
 
+NUMERO SCRIPTS
+NUMERO SPRITE
+NUMERO SOUNDS
+NUMERO ANIMATIONS
