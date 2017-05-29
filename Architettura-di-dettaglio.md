@@ -16,6 +16,9 @@
 ## Uccelli
 • Gli uccelli dovranno attaccare dall'alto il protagonista andandogli addosso con lo scopo di ferirlo.
 
+## Cavalieri
+• I cavalieri dovranno attaccare il protagonista mediante colpi corpo a corpo.
+
 ## Drago
 • Il drago dovrà essere il "Boss" del primo livello di gioco.
 • Il drago dovrà avere una vita maggiore rispetto agli altri nemici.
@@ -39,4 +42,3 @@
 • I blocchi verdi dovranno essere parte di ground scriptato in maniera tale da danneggiare il giocatore laddove ci salga sopra anche solo per un breve periodo.
 • Il danno arrecato dovrà ripetersi in un lasso di tempo circoscritto nel tempo di reazione del giocatore.
 • Il danno arrecato potrà variare in base alla tonalità di verde.
-
