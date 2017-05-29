@@ -13,13 +13,13 @@
 • I nemici dovranno attaccare soltanto da una certa distanza dal giocatore. <br>
 • I nemici dovranno essere feriti lanciando i coltelli o colpendoli in testa con un salto. 
 
-## Uccelli
+### Uccelli
 • Gli uccelli dovranno attaccare dall'alto il protagonista andandogli addosso con lo scopo di ferirlo.
 
-## Cavalieri
+### Cavalieri
 • I cavalieri dovranno attaccare il protagonista mediante colpi corpo a corpo.
 
-## Drago
+### Drago
 • Il drago dovrà essere il "Boss" del primo livello di gioco. <br>
 • Il drago dovrà avere una vita maggiore rispetto agli altri nemici. <br>
 • Il drago dovrà sparare "proiettili" di fuoco verso il giocatore. <br>
@@ -28,17 +28,17 @@
 
 # Ambientazione di gioco
 
-## Nuvole
+### Nuvole
 • Le nuvole dovranno essere lo sfondo principale e, dunque, sempre presente. <br>
 • Le nuvole dovranno muoversi nel senso opposto rispetto al giocatore dando una sensazione di tridimensionalità. 
 
-## Blocchi rossi
+### Blocchi rossi
 • I blocchi rossi dovranno essere il principale ground di gioco sul quale l'utente potrà tranquillamente camminare, saltare, posare, etc.
 
-## Blocchi gialli
+### Blocchi gialli
 • I blocchi gialli dovranno essere parte di ground scriptato in maniera tale da muoversi più o meno velocemente fungendo da piattaforme.
 
-## Blocchi verdi
+### Blocchi verdi
 • I blocchi verdi dovranno essere parte di ground scriptato in maniera tale da danneggiare il giocatore laddove ci salga sopra anche solo per un breve periodo. <br>
 • Il danno arrecato dovrà ripetersi in un lasso di tempo in relazione al tempo di reazione del giocatore. <br>
 • Il danno arrecato potrà variare in base alla tonalità di verde.
