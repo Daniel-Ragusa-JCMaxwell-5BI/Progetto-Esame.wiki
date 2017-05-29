@@ -14,15 +14,18 @@
 • I nemici dovranno essere feriti lanciando i coltelli o colpendoli in testa con un salto. 
 
 ### Uccelli
-• Gli uccelli dovranno attaccare dall'alto il protagonista andandogli addosso con lo scopo di ferirlo.
+• Gli uccelli dovranno attaccare dall'alto il protagonista andandogli addosso con lo scopo di ferirlo. <br>
+• Dovranno essere dotati di animazione.
 
 ### Cavalieri
-• I cavalieri dovranno attaccare il protagonista mediante colpi corpo a corpo.
+• I cavalieri dovranno attaccare il protagonista mediante colpi corpo a corpo. <br>
+• Dovranno essere dotati di animazione.
 
 ### Drago
 • Il drago dovrà essere il "Boss" del primo livello di gioco. <br>
 • Il drago dovrà avere una vita maggiore rispetto agli altri nemici. <br>
 • Il drago dovrà sparare "proiettili" di fuoco verso il giocatore. <br>
+• Dovrà essere dotati di animazione.
 
 <hr>
 
