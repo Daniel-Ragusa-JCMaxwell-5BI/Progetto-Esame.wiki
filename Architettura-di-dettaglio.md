@@ -53,13 +53,13 @@
 • Venti scripts totali.
 
 ### Facile [9] 
-• **CommandsGame **<br>
+• **CommandsGame**<br>
 • **CreditsScene** <br>
-• **ExitCommands **<br>
-• **PlotNoChoice **<br>
-• **PlotYesChoice **<br>
-• **StartScene **<br>
-• **StartLevel **<br>
+• **ExitCommands**<br>
+• **PlotNoChoice**<br>
+• **PlotYesChoice**<br>
+• **StartScene**<br>
+• **StartLevel**<br>
 
 Tutti i summenzionati scripts servono a passare da una scena all'altra, permettendo all'utente di muoversi liberamente all'interno del videogioco. <br>
 
