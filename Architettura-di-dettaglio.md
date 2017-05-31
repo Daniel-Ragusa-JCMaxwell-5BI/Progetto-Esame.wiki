@@ -53,36 +53,36 @@
 • Venti scripts totali.
 
 ### Facile [10] 
-• CommandsGame
-• CreditsScene
-• ExitCommands
-• PlotNoChoice
-• PlotYesChoice
-• SettingsScene
-• StartScene
-• StartLevel
+• CommandsGame <br>
+• CreditsScene <br>
+• ExitCommands <br>
+• PlotNoChoice <br>
+• PlotYesChoice <br>
+• SettingsScene <br>
+• StartScene <br>
+• StartLevel <br>
 
-Tutti i summenzionati scripts servono a passare da una scena all'altra, permettendo all'utente di muoversi liberamente all'interno del videogioco.
+Tutti i summenzionati scripts servono a passare da una scena all'altra, permettendo all'utente di muoversi liberamente all'interno del videogioco. <br>
 
-• ExitGame: scripts che permette di uscire dal gioco, terminando il .exe.
+• ExitGame: scripts che permette di uscire dal gioco, terminando il .exe. <br>
 
 ### Medio
-• PlayerMovement: Script che gestisce i movimenti del giocatore permettendogli di muoversi liberamente nei vari livelli di gioco, andando avanti ed indietro tramite l'uso delle frecce direzionali e di saltare tramite l'uso della barra spaziatrice. Viene inoltre gestita la responsività dei comandi, la velocità di movimento e la potenza del salto.
-• CameraBehaviour: Script che gestisce il movimento della camera, essa infatti dovrà seguire il giocatore in maniera tale da dare una visione del gioco fluida e non noiosa. Viene inoltre gestito il ritardo dell'operazione.
+• PlayerMovement: Script che gestisce i movimenti del giocatore permettendogli di muoversi liberamente nei vari livelli di gioco, andando avanti ed indietro tramite l'uso delle frecce direzionali e di saltare tramite l'uso della barra spaziatrice. Viene inoltre gestita la responsività dei comandi, la velocità di movimento e la potenza del salto. <br>
+• CameraBehaviour: Script che gestisce il movimento della camera, essa infatti dovrà seguire il giocatore in maniera tale da dare una visione del gioco fluida e non noiosa. Viene inoltre gestito il ritardo dell'operazione. <br>
 • ParallaxBackground: Script che gestisce il background del gioco, in questo caso le nuvole, in maniera tale che questo si muova nel senso opposto rispetto al giocatore creando un effetto tridimensionale.
 
 ### Difficile
-• BulletBehaviour: Script che gestisce i "proiettili" del gioco, ossia tutti quegli oggetti che possono essere lanciati dal personaggio o dai nemici. Gestisce dunque la creazione di oggetti e la loro distruzione, in quanto se un oggetto toccherà un corpo rigido si distruggerà.
-• MonsterBehaviour: Script che gestisce l'attacco dei nemici del gioco, generalmente chiamati mostri. Essi infatti dovranno attaccare il bersaglio solo in determinate circostanze e non potranno attaccarlo entro certi limiti di tempi in maniera tale da dare all'utente il tempo di reagire.
+• BulletBehaviour: Script che gestisce i "proiettili" del gioco, ossia tutti quegli oggetti che possono essere lanciati dal personaggio o dai nemici. Gestisce dunque la creazione di oggetti e la loro distruzione, in quanto se un oggetto toccherà un corpo rigido si distruggerà. <br>
+• MonsterBehaviour: Script che gestisce l'attacco dei nemici del gioco, generalmente chiamati mostri. Essi infatti dovranno attaccare il bersaglio solo in determinate circostanze e non potranno attaccarlo entro certi limiti di tempi in maniera tale da dare all'utente il tempo di reagire. <br>
 • PlayerAttack: Script che gestisce l'attacco del personaggio principale del gioco, gestendo il tempo d'attesa tra un attacco e l'altro, la loro direzione, etc.
 
 <hr>
 
 # Animazioni
-• Main_Character_AnimationMovement: Animazione che gestisce il movimento che il personaggio principale compie durante la cammina. Viene anche gestito l'inizio e la fine dell'animazione stessa, ossia quando essa deve iniziare e quando essa deve finire.
-• Main_Character_Jump: Animazione che gestisce il movimento che il personaggio principale compie durante il salto. Anche qua viene gestito quando deve iniziare e quando deve finire. 
-• Enemy_Uccello_BasicMovement: Animazione che gestisce il movimento che il nemico "Uccello" possiede.
-• Enemy_Cavaliere_BasicMovement: Animazione che gestisce il movimento che il nemico "Cavaliere" possiede.
+• Main_Character_AnimationMovement: Animazione che gestisce il movimento che il personaggio principale compie durante la cammina. Viene anche gestito l'inizio e la fine dell'animazione stessa, ossia quando essa deve iniziare e quando essa deve finire. <br>
+• Main_Character_Jump: Animazione che gestisce il movimento che il personaggio principale compie durante il salto. Anche qua viene gestito quando deve iniziare e quando deve finire. <br>
+• Enemy_Uccello_BasicMovement: Animazione che gestisce il movimento che il nemico "Uccello" possiede. <br>
+• Enemy_Cavaliere_BasicMovement: Animazione che gestisce il movimento che il nemico "Cavaliere" possiede. <br>
 • Enemy_Draghetto_BasicMovement: Animazione che gestisce il movimento che il nemico "Draghetto" possiede.
 
 <hr>
