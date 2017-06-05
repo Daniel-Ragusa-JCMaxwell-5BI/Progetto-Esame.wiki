@@ -86,9 +86,10 @@ Tutti i summenzionati scripts servono a passare da una scena all'altra, permette
 
 <hr>
 
-# Scripts
+# Scene
 • **Progetto Esame**: Scena contenente la schermata di gioco.<br>
 • **Death Scene** : Scena che viene richiamata quando il personaggio perde la vita.<br>
 • **Star Game** : Scena contenente il menù iniziale dove sarà possibile cliccare vari bottoni per spostarsi tra le vare 
     scene di gioco.<br>
 •**Credits** : Scena contenente tutti i crediti di gioco ovvero i vari riconoscimenti.<br>
+•**Commands** : Scena contenente i vari comandi  per controllare il player durante il gioco.<br>
