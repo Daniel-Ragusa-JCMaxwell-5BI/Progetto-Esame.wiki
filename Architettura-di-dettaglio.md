@@ -85,3 +85,10 @@ Tutti i summenzionati scripts servono a passare da una scena all'altra, permette
 • **Enemy_Draghetto_BasicMovement**: Animazione che gestisce il movimento che il nemico "Draghetto" possiede.
 
 <hr>
+
+# Scripts
+• **Progetto Esame**: Scena contenente la schermata di gioco.<br>
+• **Death Scene** : Scena che viene richiamata quando il personaggio perde la vita.<br>
+• **Star Game** : Scena contenente il menù iniziale dove sarà possibile cliccare vari bottoni per spostarsi tra le vare 
+    scene di gioco.<br>
+•**Credits** : Scena contenente tutti i crediti di gioco ovvero i vari riconoscimenti.<br>
