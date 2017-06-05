@@ -85,5 +85,3 @@ Tutti i summenzionati scripts servono a passare da una scena all'altra, permette
 • **Enemy_Draghetto_BasicMovement**: Animazione che gestisce il movimento che il nemico "Draghetto" possiede.
 
 <hr>
-
-# Scene
